@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Hariswar8018/My_Leetcode_practise/tree/master/0013-roman-to-integer) |
+| [0070-climbing-stairs](https://github.com/Hariswar8018/My_Leetcode_practise/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Hariswar8018/My_Leetcode_practise/tree/master/0509-fibonacci-number) |
 ## String
 |  |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Hariswar8018/My_Leetcode_practise/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Hariswar8018/My_Leetcode_practise/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
@@ -36,5 +38,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Hariswar8018/My_Leetcode_practise/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Hariswar8018/My_Leetcode_practise/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
